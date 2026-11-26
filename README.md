@@ -10,11 +10,11 @@ Visit: [andrijadjurovic.com](https://andrijadjurovic.com)
 
 This website showcases:
 
-- **Innovation Projects** — EcoMont, CetiNET, Embero, NeuroTrack, ETS.me, and more
-- **Technical Skills** — IoT, mobile development, AI, 3D engineering, and more
-- **International Recognition** — UN/ITU awards, Project Earth, Royal Institution
-- **Experience** — Programs, internships, educational initiatives
-- **Media Appearances** — Press coverage, podcast features
-- **Personal Background** — Education, beyond-technology interests
+- **Innovation Projects** - EcoMont, CetiNET, Embero, NeuroTrack, ETS.me, and more
+- **Technical Skills** - IoT, mobile development, AI, 3D engineering, and more
+- **International Recognition** - UN/ITU awards, Project Earth, Royal Institution
+- **Experience** - Programs, internships, educational initiatives
+- **Media Appearances** - Press coverage, podcast features
+- **Personal Background** - Education, beyond-technology interests
 
 ---
