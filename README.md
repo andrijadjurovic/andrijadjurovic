@@ -1,4 +1,4 @@
-# Andrija Đurović — Premium Personal Website
+# Andrija Đurović - Premium Personal Website
 
 A modern, premium personal website and portfolio for **Andrija Đurović**, a young developer and innovator from Podgorica, Montenegro.
 
